@@ -19,3 +19,4 @@ fastlane_config.txt
 create_robot_icon.py
 generate_app_icon.py
 source_icon.png
+测试自动版本存档功能
