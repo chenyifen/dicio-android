@@ -52,7 +52,7 @@ android {
             applicationIdSuffix = ".$normalizedGitBranch"
             versionNameSuffix = "-$normalizedGitBranch"
 
-            resValue("string", "app_name", "Dicio-${gitBranch()}")
+            resValue("string", "app_name", "VoiceAssistant")
         }
         release {
             isMinifyEnabled = false

@@ -68,7 +68,11 @@ echo "✅ 安装成功"
 # 启动应用
 echo ""
 echo "🎯 5. 启动应用..."
-package_name="com.ai.assistant"
+# Debug 构建会根据 git 分支添加后缀，需要获取实际的包名
+package_name=$(adb shell pm list packages | grep "com.ai.assistant" | cut -d: -f2)
+if [ -z "$package_name" ]; then
+    package_name="com.ai.assistant"
+fi
 activity_name="com.ai.assistant.MainActivity"
 
 adb shell am start -n "$package_name/$activity_name"
