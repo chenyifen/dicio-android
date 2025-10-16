@@ -23,16 +23,16 @@ plugins {
 }
 
 android {
-    namespace = "org.stypox.dicio"
+    namespace = "com.ai.assistant"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "org.stypox.dicio"
+        applicationId = "com.ai.assistant"
         minSdk = 21
         targetSdk = 36
         versionCode = 16
         versionName = "3.2"
-        testInstrumentationRunner = "org.stypox.dicio.CustomTestRunner"
+        testInstrumentationRunner = "com.ai.assistant.CustomTestRunner"
 
         vectorDrawables.useSupportLibrary = true
 

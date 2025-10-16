@@ -18,7 +18,7 @@
  */
 
 
-group = "org.stypox.dicio.sentencesCompilerPlugin"
+group = "com.ai.assistant.sentencesCompilerPlugin"
 
 plugins {
     `kotlin-dsl`
@@ -27,8 +27,8 @@ plugins {
 gradlePlugin {
     plugins {
         create("sentences-compiler-plugin") {
-            id = "org.stypox.dicio.sentencesCompilerPlugin"
-            implementationClass = "org.stypox.dicio.sentencesCompilerPlugin.SentencesCompilerPlugin"
+            id = "com.ai.assistant.sentencesCompilerPlugin"
+            implementationClass = "com.ai.assistant.sentencesCompilerPlugin.SentencesCompilerPlugin"
         }
     }
 }

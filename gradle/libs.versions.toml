@@ -51,7 +51,7 @@ desugar_jdk_libs = { module = "com.android.tools:desugar_jdk_libs", version.ref 
 # update versions for dicio-* libraries in settings.gradle.kts (they are included via git)
 dicio-numbers = { module = "git.included.build:dicio-numbers" }
 dicio-sentences-compiler = { module = "git.included.build:dicio-sentences-compiler" }
-dicio-sentences-compiler-plugin = { module = "org.stypox.dicio.sentencesCompilerPlugin:sentences-compiler-plugin" }
+dicio-sentences-compiler-plugin = { module = "com.ai.assistant.sentencesCompilerPlugin:sentences-compiler-plugin" }
 exp4j = { module = "net.objecthunter:exp4j", version.ref = "exp4j" }
 hilt-android = { module = "com.google.dagger:hilt-android", version.ref = "dagger" }
 hilt-android-compiler = { module = "com.google.dagger:hilt-android-compiler", version.ref = "dagger" }
@@ -96,4 +96,4 @@ com-google-dagger-hilt-android = { id = "com.google.dagger.hilt.android", versio
 com-google-protobuf = { id = "com.google.protobuf", version.ref = "protobufPlugin" }
 
 # this is a local plugin, so "version" here is completely useless
-dicio-sentences-compiler-plugin = { id = "org.stypox.dicio.sentencesCompilerPlugin", version = "1.0" }
+dicio-sentences-compiler-plugin = { id = "com.ai.assistant.sentencesCompilerPlugin", version = "1.0" }
